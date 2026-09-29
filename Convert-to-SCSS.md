@@ -71,11 +71,12 @@ If `magic-styles.css` exists next to `index.html`, Wizly can help in two differe
 
 ## Related Wiki Pages
 
-- [SCSS Structure](./SCSS-Structure.md)
-- [CSS Requirements](./CSS-Requirements.md)
+- [SCSS Structure](SCSS-Structure)
+- [CSS Requirements](CSS-Requirements)
 
 ## Good Follow-Up Steps
 
-- [Themes](./Themes.md)
-- [Theme Color Utilities](./Theme-Color-Utilities.md)
-- [Runtime Settings](./Runtime-Settings.md)
+- [Themes](Themes)
+- [Theme Color Utilities](Theme-Color-Utilities)
+- [Magic Colors](Magic-Colors)
+- [Runtime Settings](Runtime-Settings)

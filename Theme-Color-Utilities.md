@@ -130,6 +130,7 @@ This is especially useful when:
 
 ## Related Wiki Pages
 
-- [Themes](./Themes.md)
-- [Convert to SCSS](./Convert-to-SCSS.md)
-- [SCSS Structure](./SCSS-Structure.md)
+- [Themes](Themes)
+- [Convert to SCSS](Convert-to-SCSS)
+- [SCSS Structure](SCSS-Structure)
+- [Magic Colors](Magic-Colors)

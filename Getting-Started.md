@@ -36,7 +36,7 @@ Important to know:
 - You can still use normal CSS files in this setup if that is easier for the team.
 - SCSS mainly gives you more structure and flexibility on top of regular CSS.
 
-See [Convert to SCSS](./Convert-to-SCSS.md).
+See [Convert to SCSS](Convert-to-SCSS).
 
 ### 4. Add Themes If Branding Matters
 
@@ -55,7 +55,9 @@ Why this is useful:
 - It supports multi-theme setups.
 - It prepares the project for runtime switching later on.
 
-See [Themes](./Themes.md).
+See [Themes](Themes).
+
+Do you already use a Magic `.eng` color file? Run `Wizly: Import Magic Color File (SCSS)` to keep using the same Magic color numbers as CSS classes. See [Magic Colors](Magic-Colors).
 
 If you only want one fixed theme without runtime switching, Wizly can now offer to activate the first generated single light/dark theme in `index.html`. If you skip that, you can still activate it later by linking the CSS manually or by using runtime settings with `themeMode: "single"`.
 
@@ -68,14 +70,14 @@ Typical commands:
 - `Wizly: Setup Runtime Settings (Angular)`
 - `Wizly: Sync Runtime Themes (Angular)`
 
-This setup can also scaffold the theme selector and the dark/light/system mode toggle. These are included through the runtime settings command, not through separate commands. For the generated components and the custom approach, see [Theme Selector and Mode Toggle](./Theme-Selector-and-Mode-Toggle.md).
+This setup can also scaffold the theme selector and the dark/light/system mode toggle. These are included through the runtime settings command, not through separate commands. For the generated components and the custom approach, see [Theme Selector and Mode Toggle](Theme-Selector-and-Mode-Toggle).
 
 Why this is useful:
 
 - It allows theme switching at runtime.
 - It lets you deploy the same source with different themes based on the host or URL.
 
-See [Runtime Settings](./Runtime-Settings.md).
+See [Runtime Settings](Runtime-Settings).
 
 ### 6. Verify The Angular Setup
 
@@ -83,7 +85,7 @@ After the SCSS, theme, and runtime flow is in place, run:
 
 - `Wizly: Check Angular Setup (Report)`
 
-This gives you a quick report of whether the expected SCSS, theme, and runtime markers look consistent. The same report also checks how your `@magic-xpa/*` packages are declared. See [Check Angular Setup](./Check-Angular-Setup.md).
+This gives you a quick report of whether the expected SCSS, theme, and runtime markers look consistent. The same report also checks how your `@magic-xpa/*` packages are declared. See [Check Angular Setup](Check-Angular-Setup).
 
 ### 7. Roll Out to More Files
 
@@ -126,8 +128,10 @@ This keeps your project customizations intact while still letting you adopt impr
 
 ## Next Pages
 
-- [Convert to SCSS](./Convert-to-SCSS.md)
-- [Themes](./Themes.md)
-- [Runtime Settings](./Runtime-Settings.md)
-- [Theme Color Utilities](./Theme-Color-Utilities.md)
-- [Angular](./Angular.md)
+- [Convert to SCSS](Convert-to-SCSS)
+- [Themes](Themes)
+- [Runtime Settings](Runtime-Settings)
+- [Theme Color Utilities](Theme-Color-Utilities)
+- [Magic Colors](Magic-Colors)
+- [Check Angular Setup](Check-Angular-Setup)
+- [Angular](Angular)

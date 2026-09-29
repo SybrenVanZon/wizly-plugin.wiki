@@ -31,7 +31,7 @@ If you only want one fixed theme with no runtime switching, you do not need this
 
 ## Recommended Order Inside This Topic
 
-1. Start with [Themes](./Themes.md) if you still need to generate theme bundles.
+1. Start with [Themes](Themes) if you still need to generate theme bundles.
 2. Run `Wizly: Setup Runtime Settings (Angular)`.
 3. Run `Wizly: Sync Runtime Themes (Angular)` after you add or change theme bundles.
 
@@ -56,7 +56,7 @@ This can include:
 
 These are included as part of the runtime settings setup. They are not separate commands.
 
-For the generated selector/toggle components and the custom-UI approach on top of `WizlySettingsService`, see [Theme Selector and Mode Toggle](./Theme-Selector-and-Mode-Toggle.md).
+For the generated selector/toggle components and the custom-UI approach on top of `WizlySettingsService`, see [Theme Selector and Mode Toggle](Theme-Selector-and-Mode-Toggle).
 
 ### One Central Place For Form-Field Style
 
@@ -303,6 +303,6 @@ It also updates `document.documentElement.style.colorScheme`.
 
 ### Important Notes
 
-- The theme selector and mode toggle are documented separately in [Theme Selector and Mode Toggle](./Theme-Selector-and-Mode-Toggle.md).
+- The theme selector and mode toggle are documented separately in [Theme Selector and Mode Toggle](Theme-Selector-and-Mode-Toggle).
 - The runtime loader still sets the HTML hooks and `color-scheme`, so your own CSS can react to them as well
 - `Wizly: Setup Runtime Settings (Angular)` wires up the settings service and startup loading, but you still choose where your own theme UI appears in the application

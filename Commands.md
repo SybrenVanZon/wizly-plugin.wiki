@@ -24,8 +24,8 @@ This page lists the main Wizly commands grouped by purpose.
 - `Wizly: Generate Angular Material Theme (SCSS)`
 - `Wizly: Generate Theme Bundle (Blank SCSS)`
 - `Wizly: Generate Theme Color Utilities (SCSS)`
-- `Wizly: Import Magic Color File (SCSS)`
-- `Wizly: Check Angular Setup (Report)` — see [Check Angular Setup](./Check-Angular-Setup.md) for what the report verifies, including the Magic dependency findings
+- `Wizly: Import Magic Color File (SCSS)` — see [Magic Colors](Magic-Colors)
+- `Wizly: Check Angular Setup (Report)` — see [Check Angular Setup](Check-Angular-Setup) for what the report verifies, including the Magic dependency findings
 - `Wizly: Setup Runtime Settings (Angular)`
 - `Wizly: Sync Runtime Themes (Angular)`
 
@@ -39,8 +39,9 @@ Use `Ctrl+Shift+P` in VS Code and type `Wizly`.
 
 ## Recommended Reading
 
-- [Getting Started](./Getting-Started.md)
-- [Angular](./Angular.md)
-- [Themes](./Themes.md)
-- [Runtime Settings](./Runtime-Settings.md)
-- [Check Angular Setup](./Check-Angular-Setup.md)
+- [Getting Started](Getting-Started)
+- [Angular](Angular)
+- [Themes](Themes)
+- [Runtime Settings](Runtime-Settings)
+- [Check Angular Setup](Check-Angular-Setup)
+- [Magic Colors](Magic-Colors)

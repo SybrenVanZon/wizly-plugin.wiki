@@ -119,7 +119,7 @@ Useful service members include:
 - `canUserSwitchMode()`
 - `setTheme(selection)`
 - `setMode(mode)`
-- `getValue(key, fallback)` — reads your own custom values from `settings.json` (see [Runtime Settings](./Runtime-Settings.md#custom-values-and-host-overrides))
+- `getValue(key, fallback)` — reads your own custom values from `settings.json` (see [Runtime Settings](Runtime-Settings#custom-values-and-host-overrides))
 
 The service state also exposes values such as:
 
@@ -187,7 +187,7 @@ It also updates `document.documentElement.style.colorScheme`.
 
 ## Important Notes
 
-- The theme selector becomes interactive when `themeMode` is `multi`, or when `themeMode` is `hostbased` and the current host has more than one theme (see [Runtime Settings](./Runtime-Settings.md#hostbased-with-multiple-themes-per-host)).
+- The theme selector becomes interactive when `themeMode` is `multi`, or when `themeMode` is `hostbased` and the current host has more than one theme (see [Runtime Settings](Runtime-Settings#hostbased-with-multiple-themes-per-host)).
 - The user's selected theme is stored in local storage under `wizly.themeHref`.
 - The user's selected mode is stored in local storage under `wizly.themePreference`.
 - `defaultTheme` and `defaultThemePreference` act as the starting values or fallback values.
